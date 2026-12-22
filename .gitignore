@@ -1,7 +1,10 @@
 node_modules
 .next
+.cache
 out
 next-env.d.ts
+scripts/
 *.tsbuildinfo
+.env
 .env*.local
 .DS_Store
