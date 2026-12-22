@@ -25,7 +25,6 @@ export function ProfileSidebar({
   return (
     <aside className="profile" aria-label={labels.profile}>
       <div className="profile-main">
-        <p className="eyebrow">{labels.portfolio}</p>
         <div className="who">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
@@ -65,7 +64,6 @@ export function ProfileSidebar({
       <nav className="quick" aria-label={labels.contact}>
         <h2 className="eyebrow">{labels.contact}</h2>
         <ul>
-          <li><a href={`mailto:${profile.email}`}>{profile.email}</a></li>
           <li>
             <a href={profile.links.linkedin} target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
